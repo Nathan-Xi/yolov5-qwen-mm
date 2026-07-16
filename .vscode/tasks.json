@@ -1,0 +1,41 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build: cross release",
+            "type": "shell",
+            "command": "${workspaceFolder}/scripts/build_rk3588.sh cross release",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [
+                "$gcc"
+            ]
+        },
+        {
+            "label": "build: cross debug",
+            "type": "shell",
+            "command": "${workspaceFolder}/scripts/build_rk3588.sh cross debug",
+            "group": "build",
+            "problemMatcher": [
+                "$gcc"
+            ]
+        },
+        {
+            "label": "build: native",
+            "type": "shell",
+            "command": "${workspaceFolder}/scripts/build_rk3588.sh native",
+            "group": "build",
+            "problemMatcher": [
+                "$gcc"
+            ]
+        },
+        {
+            "label": "clean",
+            "type": "shell",
+            "command": "${workspaceFolder}/scripts/build_rk3588.sh clean",
+            "group": "build"
+        }
+    ]
+}

@@ -1,0 +1,52 @@
+{
+    "configurations": [
+        {
+            "name": "RK3588-EVB7-V11-Buildroot",
+            "includePath": [
+                "${workspaceFolder}/include",
+                "${workspaceFolder}/src",
+                "${workspaceFolder}/**",
+                "/home/tronlong/RK3588-EVB7-V11/rockchip_3588_linux/buildroot/output/rockchip_rk3588_evb7_v11/rockchip_rk3588/host/aarch64-buildroot-linux-gnu/sysroot/usr/include",
+                "/home/tronlong/RK3588-EVB7-V11/rockchip_3588_linux/buildroot/output/rockchip_rk3588_evb7_v11/rockchip_rk3588/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/rknn",
+                "/home/tronlong/RK3588-EVB7-V11/rockchip_3588_linux/buildroot/output/rockchip_rk3588_evb7_v11/rockchip_rk3588/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/rga",
+                "/home/tronlong/RK3588-EVB7-V11/rockchip_3588_linux/buildroot/output/rockchip_rk3588_evb7_v11/rockchip_rk3588/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/qt5",
+                "/home/tronlong/RK3588-EVB7-V11/rockchip_3588_linux/buildroot/output/rockchip_rk3588_evb7_v11/rockchip_rk3588/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/qt5/QtCore",
+                "/home/tronlong/RK3588-EVB7-V11/rockchip_3588_linux/buildroot/output/rockchip_rk3588_evb7_v11/rockchip_rk3588/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/qt5/QtGui",
+                "/home/tronlong/RK3588-EVB7-V11/rockchip_3588_linux/buildroot/output/rockchip_rk3588_evb7_v11/rockchip_rk3588/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/qt5/QtWidgets",
+                "/home/tronlong/RK3588-EVB7-V11/rockchip_3588_linux/buildroot/output/rockchip_rk3588_evb7_v11/rockchip_rk3588/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/qt5/QtMultimedia",
+                "/home/tronlong/RK3588-EVB7-V11/rockchip_3588_linux/buildroot/output/rockchip_rk3588_evb7_v11/rockchip_rk3588/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/qt5/QtMultimediaWidgets",
+                "/home/tronlong/RK3588-EVB7-V11/rockchip_3588_linux/buildroot/output/rockchip_rk3588_evb7_v11/rockchip_rk3588/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/gstreamer-1.0",
+                "/home/tronlong/RK3588-EVB7-V11/rockchip_3588_linux/buildroot/output/rockchip_rk3588_evb7_v11/rockchip_rk3588/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/glib-2.0/include",
+                "/home/tronlong/RK3588-EVB7-V11/rockchip_3588_linux/buildroot/output/rockchip_rk3588_evb7_v11/rockchip_rk3588/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/glib-2.0",
+                "/home/tronlong/RK3588-EVB7-V11/rockchip_3588_linux/buildroot/output/rockchip_rk3588_evb7_v11/rockchip_rk3588/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/cairo",
+                "${workspaceFolder}/third_party/llama.cpp/include"
+            ],
+            "browse": {
+                "path": [
+                    "${workspaceFolder}/include",
+                    "${workspaceFolder}/src",
+                    "/home/tronlong/RK3588-EVB7-V11/rockchip_3588_linux/buildroot/output/rockchip_rk3588_evb7_v11/rockchip_rk3588/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/qt5"
+                ],
+                "limitSymbolsToIncludedHeaders": false
+            },
+            "compilerPath": "/home/tronlong/RK3588-EVB7-V11/rockchip_3588_linux/buildroot/output/rockchip_rk3588_evb7_v11/rockchip_rk3588/host/bin/aarch64-linux-gcc",
+            "cStandard": "c11",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "linux-gcc-arm64",
+            "compilerArgs": [
+                "-mcpu=cortex-a76+crypto+crc",
+                "-mtune=cortex-a76"
+            ],
+            "defines": [
+                "RK3588",
+                "DEBUG_BUILD",
+                "QT_CORE_LIB",
+                "QT_GUI_LIB",
+                "QT_WIDGETS_LIB",
+                "QT_MULTIMEDIA_LIB",
+                "QT_MULTIMEDIAWIDGETS_LIB"
+            ]
+        }
+    ],
+    "version": 4
+}
